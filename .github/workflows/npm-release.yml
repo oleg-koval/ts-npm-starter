@@ -14,6 +14,8 @@ permissions:
 jobs:
   release:
     name: semantic-release
+    # The template's own npm name belongs to someone else; generated repos still release.
+    if: ${{ !github.event.repository.is_template }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
