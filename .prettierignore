@@ -1,0 +1,2 @@
+.agents/shared/**
+.github/workflows/fleet-automerge.yml
