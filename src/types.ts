@@ -5,8 +5,7 @@
 // ---------------------------------------------------------------------------
 
 export type GreetResult =
-  | { ok: true; message: string }
-  | { ok: false; reason: "empty_name" };
+  { ok: true; message: string } | { ok: false; reason: "empty_name" };
 
 export interface GreetOptions {
   /** Name to greet. Must be non-empty.

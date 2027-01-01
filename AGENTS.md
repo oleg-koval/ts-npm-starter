@@ -33,7 +33,10 @@ npx lefthook install
 
 ## Conventions
 
-- TypeScript 5, strict mode, NodeNext modules. ESM only.
+- TypeScript 7, strict mode, NodeNext modules. ESM only.
+  `@typescript/native` is TypeScript 7 and provides `tsc` (type-checking). The `typescript`
+  name holds the TypeScript 6 API that typescript-eslint, TypeDoc and tsup still require.
+  Keep the native alias name: npm links its `tsc` ahead of the TypeScript 6 one by path order.
 - Conventional Commits drive versioning via semantic-release.
   Use `feat:`, `fix:`, `feat!:` for breaking, `chore:`/`docs:`/`test:` for no release.
 - Tests live in `tests/`, mirror `src/` layout, use Vitest. Prefer integration tests
