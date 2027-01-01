@@ -16,13 +16,13 @@
 
 | Concern   | Tool                                                                                                |
 | --------- | --------------------------------------------------------------------------------------------------- |
-| Language  | TypeScript 5 — strict mode, `NodeNext` modules                                                      |
+| Language  | TypeScript 7 — strict mode, `NodeNext` modules                                                      |
 | Build     | [tsup](https://tsup.egoist.dev/) — ESM + `.d.ts` in one command                                     |
 | Tests     | [Vitest](https://vitest.dev/) — fast, native ESM, coverage with v8                                  |
 | Lint      | [typescript-eslint](https://typescript-eslint.io/) — strict type-aware rules                        |
 | Format    | [Prettier](https://prettier.io/)                                                                    |
 | Release   | [semantic-release](https://semantic-release.gitbook.io/) — fully automated npm publish              |
-| CI        | GitHub Actions — typecheck + lint + test (Node 20 & 22 matrix)                                      |
+| CI        | GitHub Actions — typecheck + lint + test (Node 22 & 24 matrix)                                      |
 | Coverage  | [Coveralls](https://coveralls.io/) — via `GITHUB_TOKEN`, no extra secrets                           |
 | Docs      | [TypeDoc](https://typedoc.org/) → GitHub Pages                                                      |
 | Security  | CodeQL weekly scan                                                                                  |
